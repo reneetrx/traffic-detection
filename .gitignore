@@ -1,3 +1,9 @@
 # Prepared dataset & label caches
 dataset/
 *.cache
+
+# Generated training outputs and model weights
+runs/
+detection/
+*.pt
+__pycache__/
